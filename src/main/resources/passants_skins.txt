@@ -1,0 +1,31 @@
+# Un ou plusieurs pseudos Minecraft ou UUID de joueurs par ligne (séparés par des espaces).
+# Ajoutez-en autant que vous voulez, puis relancez le monde.
+Notch jeb_ Dinnerbone Grumm Searge Dream Technoblade DanTDM CaptainSparklez Grian
+MumboJumbo Skeppy BadBoyHalo GeorgeNotFound Sapnap TommyInnit Tubbo Ph1LzA WilburSoot Ranboo
+Illumina Fruitberries PeteZahHutt Smallishbeans GoodTimeWithScar ZombieCleo EthosLab Etho Xisuma Docm77
+BdoubleO100 rendog iskall85 Keralis Squeezie Aypierre Siphano Frigiel Zerator Gotaga
+Michou Inoxtag Steve
+Adam Alex Alice Arthur Axel Bastien Baptiste Benjamin Camille Chloe
+Clara Clement Dylan Elliot Emma Enzo Ethan Evan Gabin Gabriel
+Hugo Ines Jade Jules Julien Kevin Kylian Lea Leo Lilou
+Lina Lisa Louis Louna Lucas Lucie Mael Manon Mathis Matteo
+Maxime Mia Nathan Noah Noe Nolan Paul Quentin Raphael Romain
+Sacha Sarah Theo Thomas Timeo Tom Valentin Yanis Zoe Aiden
+Amy Andrew Anna Ben Blake Brian Caleb Carlos Chris Daniel
+David Diego Emily Eric Felix Finn Grace Hannah Henry Ian
+Isaac Jack Jacob Jake James Jason John Josh Kyle Liam
+Logan Luke Mark Mason Matt Max Mike Nick Oliver Oscar
+Owen Ryan Sam Sean Sophie Tyler Will Zack Akira Hiro
+Kai Kenji Ren Sora Yuki Haru Luna Nova Aria Iris
+Nora Elsa Hans Karl Lars Sven Ivan Igor Pedro Pablo
+Juan Mario Marco Luca Mehdi Karim Amine Sofia Nina Maya
+Wolf Fox Bear Tiger Lion Eagle Raven Shadow Ghost Ninja
+Pirate Knight Wizard Dragon Phoenix Viper Cobra Shark Panda Koala
+Otter Falcon Hunter Ranger Rogue Sniper Slayer Reaper Storm Thunder
+Frost Blaze Flame Ember Ash Stone Rock River Ocean Sky
+Star Moon Sun Night Dark Light Pixel Block Cube Diamond
+Emerald Ruby Gold Iron Redstone Creeper Zombie Skeleton Ender Nether
+Miner Builder Crafter Farmer Potato Banana Cookie Waffle Pancake Muffin
+Taco Pizza Sushi Cheese Bacon Mango Lemon Apple Cherry Peach
+Melon Pumpkin Carrot Toast Noodle Pickle Nugget Donut Candy Honey
+Sugar Pepper Salt Coffee
