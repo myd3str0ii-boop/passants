@@ -48,10 +48,10 @@ public class PassantRenderer extends HumanoidMobRenderer<PassantEntity, PlayerMo
                        MultiBufferSource tampon, int lumiere) {
         model = apparence(passant).bras_fins() ? modeleFin : modeleClassique;
         // Un passant n'a jamais rien en main, sauf une arme : bras tendus pour viser.
-        HumanoidModel.ArmPose pose = passant.getMainHandItem().isEmpty()
+        HumanoidModel.ArmPose posture = passant.getMainHandItem().isEmpty()
                 ? HumanoidModel.ArmPose.EMPTY : HumanoidModel.ArmPose.CROSSBOW_HOLD;
-        model.rightArmPose = pose;
-        model.leftArmPose = pose;
+        model.rightArmPose = posture;
+        model.leftArmPose = posture;
         super.render(passant, rotation, partiel, pose, tampon, lumiere);
     }
 
