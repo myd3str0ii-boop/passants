@@ -8,6 +8,11 @@ public final class Config {
     public static final ForgeConfigSpec.IntValue MAXIMUM, INTERVALLE, GROUPE, SKINS_MAX;
     public static final ForgeConfigSpec.DoubleValue CHANCE_BAGARRE, BLOCAGE;
     public static final ForgeConfigSpec.BooleanValue NOMS, VARIANTES;
+    // --- Compatibilité TACZ
+    public static final ForgeConfigSpec.BooleanValue TACZ_ACTIF, TACZ_CLIC_DROIT;
+    public static final ForgeConfigSpec.DoubleValue TACZ_CHANCE_ARME, TACZ_IMPRECISION, TACZ_PORTEE;
+    public static final ForgeConfigSpec.IntValue TACZ_BALLES, TACZ_DUREE;
+    public static final ForgeConfigSpec.ConfigValue<String> TACZ_ARME;
 
     static {
         ForgeConfigSpec.Builder b = new ForgeConfigSpec.Builder();
@@ -27,6 +32,24 @@ public final class Config {
                 .define("variantesDePseudos", true);
         SKINS_MAX = b.comment("Nombre maximum de skins différents chargés par session")
                 .defineInRange("skinsMax", 2000, 1, 20000);
+        b.push("tacz");
+        TACZ_ACTIF = b.comment("Active les réactions aux armes du mod TACZ (sans effet si TACZ est absent)")
+                .define("actif", true);
+        TACZ_CLIC_DROIT = b.comment("true : il faut viser (clic droit) pour effrayer ; false : il suffit de tenir l'arme pointée")
+                .define("exigerVisee", true);
+        TACZ_PORTEE = b.comment("Distance maximale (en blocs) à laquelle on effraie un passant en le visant")
+                .defineInRange("portee", 48.0D, 4.0D, 128.0D);
+        TACZ_CHANCE_ARME = b.comment("Chance qu'un passant visé sorte une arme et réplique (0.05 = 5 %)")
+                .defineInRange("chanceArme", 0.05D, 0.0D, 1.0D);
+        TACZ_ARME = b.comment("Identifiant de l'arme sortie par les passants")
+                .define("arme", "tacz:glock_17");
+        TACZ_BALLES = b.comment("Balles dans le chargeur de l'arme du passant (il s'enfuit quand il n'en a plus)")
+                .defineInRange("balles", 17, 1, 100);
+        TACZ_IMPRECISION = b.comment("Imprécision de tir du passant, en degrés (plus c'est grand, plus il rate)")
+                .defineInRange("imprecision", 4.0D, 0.0D, 30.0D);
+        TACZ_DUREE = b.comment("Durée maximale pendant laquelle il garde l'arme sortie, en secondes")
+                .defineInRange("dureeArme", 30, 5, 300);
+        b.pop();
         SPEC = b.build();
     }
 

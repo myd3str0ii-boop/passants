@@ -19,19 +19,19 @@ class FuirGoal extends Goal {
 
     @Override
     public boolean canUse() {
-        LivingEntity agresseur = passant.getLastHurtByMob();
-        if (agresseur == null || (passant.estBagarreur() && passant.getHealth() > 6.0F)) return false;
+        LivingEntity agresseur = passant.sourceDeFrayeur();
+        if (agresseur == null) return false;
         destination = DefaultRandomPos.getPosAway(passant, 16, 7, agresseur.position());
         return destination != null;
     }
 
     @Override
     public void start() {
-        passant.getNavigation().moveTo(destination.x, destination.y, destination.z, 1.35D);
+        passant.getNavigation().moveTo(destination.x, destination.y, destination.z, 1.4D);
     }
 
     @Override
     public boolean canContinueToUse() {
-        return !passant.getNavigation().isDone();
+        return !passant.getNavigation().isDone() && passant.sourceDeFrayeur() != null;
     }
 }

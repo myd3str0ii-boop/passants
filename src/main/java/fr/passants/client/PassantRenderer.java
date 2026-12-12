@@ -6,6 +6,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import fr.passants.Config;
 import fr.passants.PassantEntity;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.model.PlayerModel;
 import net.minecraft.client.model.geom.ModelLayers;
 import net.minecraft.client.renderer.MultiBufferSource;
@@ -46,6 +47,11 @@ public class PassantRenderer extends HumanoidMobRenderer<PassantEntity, PlayerMo
     public void render(PassantEntity passant, float rotation, float partiel, PoseStack pose,
                        MultiBufferSource tampon, int lumiere) {
         model = apparence(passant).bras_fins() ? modeleFin : modeleClassique;
+        // Un passant n'a jamais rien en main, sauf une arme : bras tendus pour viser.
+        HumanoidModel.ArmPose pose = passant.getMainHandItem().isEmpty()
+                ? HumanoidModel.ArmPose.EMPTY : HumanoidModel.ArmPose.CROSSBOW_HOLD;
+        model.rightArmPose = pose;
+        model.leftArmPose = pose;
         super.render(passant, rotation, partiel, pose, tampon, lumiere);
     }
 
